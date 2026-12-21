@@ -1,6 +1,6 @@
 # Gifting Tree 🎄
 
-A "Decorate my Tree" website made for Hack Club Advent, Day 7.
+A "Decorate my Tree" website.
 
 ## This project is not complete
 
