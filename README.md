@@ -1,38 +1,45 @@
 # Gifting Tree 🎄
 
-A "Decorate my Tree" website made for Hack Club Advent, Day 7.
+A "Decorate my Tree" website: a Christmas tree where visitors hang a gift with a message for me.
 
-## This project is not complete
+## Screenshot
 
-This project is incomplete due to some technical issues.
+![Gifting Tree website](screenshot.png)
 
-## How it will work when complete
-
-These steps come from the guide and are not working yet:
+## How to use it
 
 1. Visitors see my Christmas tree and a counter showing how many gifts it has.
-2. They press **leave me a gift!**. A hint appears ("tap the tree where you want your gift!") and a **cancel** button shows up.
+2. They press **leave me a gift!**. A hint appears ("tap the tree where you want your gift!") along with a **cancel** button.
 3. They tap the tree where they want the gift. The tree gets a gold dashed outline while they choose.
-4. The gift is placed on that spot and the counter goes up. Gift positions use percentages, so they land in the same place on phone and laptop.
+4. A pop-up opens where they pick one of three gifts and write their name and a message.
+5. They press **hang gift on tree :D**. The gift appears on that spot and the counter goes up.
+6. Anyone can click a gift on the tree to read its message.
 
-## What is done
+Messages are public, so everyone who visits the page can read them. Gift positions are saved as percentages, so they land in the same place on phone and laptop.
 
-- HTML: heading, gift counter, hint, tree image, and buttons
-- CSS: dark background, centered tree, tree size, and gift styles
+## Features
 
-## What is missing
+- Gifts and messages saved with Firebase Realtime Database
+- Falling snow
+- Glowing star
+- Ribbon-style gift counter
 
-- JavaScript (placing gifts, counter update, button actions)
+## Built with
+
+HTML, CSS, JavaScript and Firebase
 
 ## Files
 
 - `index.html`
 - `main.css`
+- `script.js`
 - `tree.png`
+- `screenshot.png`
+- `gift1.png`, `gift2.png`, `gift3.png`
 
 ## How to run
 
-Open `index.html` in your browser or use Live Server in VS Code.
+Open `index.html` in your browser or use Live Server in VS Code. You need an internet connection to load and save gifts.
 
 ## Author
 

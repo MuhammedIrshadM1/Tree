@@ -1,11 +1,28 @@
+function makeSnow() {
+    for (let i = 0; i < 60; i++) {
+        const flake = document.createElement("div");
+        flake.className = "snowflake";
+        flake.textContent = "❄";
+        flake.style.left = Math.random() * 100 + "vw";
+        flake.style.fontSize = 10 + Math.random() * 16 + "px";
+        flake.style.opacity = 0.4 + Math.random() * 0.6;
+        flake.style.animationDuration = 6 + Math.random() * 8 + "s";
+        flake.style.animationDelay = -Math.random() * 10 + "s";
+        document.body.appendChild(flake);
+    }
+}
+
+makeSnow();
+
 const firebaseConfig = {
-    apiKey: "PASTE_YOUR_VALUE_HERE",
-    authDomain: "PASTE_YOUR_VALUE_HERE",
-    databaseURL: "PASTE_YOUR_VALUE_HERE",
-    projectId: "PASTE_YOUR_VALUE_HERE",
-    appId: "PASTE_YOUR_VALUE_HERE"
+  apiKey: "AIzaSyATIx3-c_RHAevcq77FDkQgrAz3y0rPA0U",
+  authDomain: "christhmastree.firebaseapp.com",
+  databaseURL: "https://christhmastree-default-rtdb.asia-southeast1.firebasedatabase.app",
+  projectId: "christhmastree",
+  storageBucket: "christhmastree.firebasestorage.app",
+  messagingSenderId: "475806667043",
+  appId: "1:475806667043:web:b9193fa83ac1d11da77c96"
 };
- 
 firebase.initializeApp(firebaseConfig);
 const notebook = firebase.database().ref("gifts");
  
@@ -116,3 +133,4 @@ formCancel.addEventListener("click", function () {
 closeButton.addEventListener("click", function () {
     readBox.close();
 });
+
