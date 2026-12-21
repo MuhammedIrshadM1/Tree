@@ -1,6 +1,6 @@
 # Gifting Tree 🎄
 
-A "Decorate my Tree" website: a Christmas tree where visitors hang a gift with a message for me.
+A "Decorate my Tree" website: a Christmas tree where visitors hang a gift with a message.
 
 ## Screenshot
 
