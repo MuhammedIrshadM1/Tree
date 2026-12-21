@@ -4,7 +4,7 @@ A "Decorate my Tree" website.
 
 ## This project is not complete
 
-This project is incomplete due to some technical issues.
+This project is incomplete due to some technical issues. I will update it when it is completed.
 
 ## How it will work when complete
 
