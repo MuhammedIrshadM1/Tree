@@ -4,7 +4,7 @@ A "Decorate my Tree" website: a Christmas tree where visitors hang a gift with a
 
 ## Screenshot
 
-![Gifting Tree website](screenshot.png)
+![Gifting Tree website](https://github.com/MuhammedIrshadM1/Tree/blob/master/image.png)
 
 ## How to use it
 
