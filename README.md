@@ -35,7 +35,7 @@ HTML, CSS, JavaScript and Firebase
 - `script.js`
 - `tree.png`
 - `screenshot.png`
-- `gift1.png`, `gift2.png`, `gift3.png`
+- `gift1.png`, `gift2.png`, `gift3.png` 
 
 ## How to run
 
