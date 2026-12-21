@@ -39,7 +39,7 @@ HTML, CSS, JavaScript and Firebase
 
 ## How to run
 
-Open `index.html` in your browser or use Live Server in VS Code. You need an internet connection to load and save gifts.
+Open `index.html` in your browser or use Live Server in VS Code. You need an internet connection to load and save gifts. 
 
 ## Author
 
